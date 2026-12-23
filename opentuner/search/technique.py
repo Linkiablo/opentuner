@@ -295,6 +295,10 @@ def register(t):
     the_registry.append(t)
 
 
+def clear_registry():
+    the_registry.clear()
+
+
 def register_generator(cls, generator_weight=1.0, *args, **kwargs):
     """
     register a technique generator - a tuple of (technique class, args, kwargs)
